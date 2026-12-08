@@ -5,3 +5,6 @@ Spring Web
 SpringDoc OpenAPI
 
 http://localhost:8282/swagger-ui/index.html
+
+
+                                                                            
